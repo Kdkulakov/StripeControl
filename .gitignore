@@ -1,0 +1,52 @@
+# macOS and Xcode
+.DS_Store
+xcuserdata/
+*.xcuserstate
+*.xcsettings
+DerivedData/
+**/.swiftpm/configuration/
+**/*.xcworkspace/xcshareddata/swiftpm/configuration/
+
+# Builds, archives, and reports
+/build/
+/release/
+.build/
+*.app/
+*.xcarchive/
+*.dSYM/
+*.xcresult/
+*.xcactivitylog
+*.log
+*.ips
+*.crash
+*~
+*.swp
+StripeControl-*.zip
+*-security-audit.html
+/reports/
+
+# Local StripeControl data and configuration
+buttons.json
+notifications.json
+local.stripecontrol.plist
+**/MCP/token
+tunnel.json
+stripecontrol-tunnel.*
+StripeControl-tunnel-*/
+Start-StripeControl-Tunnel.command
+
+# Environment files, developer tools, and keys
+.env
+.env.*
+.codex/
+.agents/
+.aws/
+.mcp.json
+auth.json
+credentials.json
+*.p8
+*.p12
+*.pem
+*.key
+*.mobileprovision
+*.provisionprofile
