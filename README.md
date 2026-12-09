@@ -2,6 +2,16 @@
 
 StripeControl adds app launchers, keyboard shortcuts, and widgets to the Touch Bar. The layout can switch automatically as you move between apps.
 
+[![StripeControl running on the MacBook Pro Touch Bar with system widgets and a focus timer](images/stripecontrol-touch-bar.png)](images/stripecontrol-touch-bar.png)
+
+## Features
+
+- **One-tap actions.** Launch apps, send keyboard shortcuts, or open a folder and a group of apps together.
+- **Per-app layouts.** Switch layouts with the active app and pin favorite controls across profiles.
+- **Live system widgets.** Monitor CPU usage, memory, battery, network activity, and disk space. Open the panel automatically for critical alerts.
+- **Focus and Codex.** Start a 25-minute focus timer and check your remaining weekly Codex limit.
+- **ChatGPT notifications.** Show messages on the Touch Bar through an optional Secure MCP Tunnel.
+
 ## Requirements
 
 - A MacBook Pro with a built-in Touch Bar and macOS 14 or later.

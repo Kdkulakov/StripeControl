@@ -15,6 +15,7 @@ files=(
     .gitignore
     LICENSE
     README.md
+    images/stripecontrol-touch-bar.png
     StripeControl.xcodeproj/project.pbxproj
     StripeControl.xcodeproj/project.xcworkspace/xcshareddata/swiftpm/Package.resolved
     StripeControl.xcodeproj/xcshareddata/xcschemes/StripeControl.xcscheme
@@ -28,7 +29,7 @@ files=(
 for source in "$root"/StripeControl/*.swift; do
     files+=("${source#"$root/"}")
 done
-for directory in StripeControl StripeControl.xcodeproj StripeControl.xcodeproj/xcshareddata \
+for directory in images StripeControl StripeControl.xcodeproj StripeControl.xcodeproj/xcshareddata \
     StripeControl.xcodeproj/xcshareddata/xcschemes scripts; do
     [[ -d "$root/$directory" && ! -L "$root/$directory" ]] || exit 1
 done
